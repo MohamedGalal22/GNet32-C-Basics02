@@ -109,10 +109,18 @@ namespace GNet32_C_Basics02
             #region Q10
             //Declare int copies = 100;. Box it into an object variable, then unbox it back into a new int
             // variable, and print both.
-            int copies = 100;
-            object obj = copies; //Boxing
-            int newCopies = (int)obj; //UnBoxing
-            Console.WriteLine($"Original copies: {copies}, Unboxed copies: {newCopies}"); 
+            //int copies = 100;
+            //object obj = copies; //Boxing
+            //int newCopies = (int)obj; //UnBoxing
+            //Console.WriteLine($"Original copies: {copies}, Unboxed copies: {newCopies}"); 
+            #endregion
+
+            #region Q11
+            //Declare an int? year = null;. Print whether it has a value, then assign it 2023 and print its value.
+            int? year = null;
+            Console.WriteLine(year.HasValue);
+            year = 2023;
+            Console.WriteLine(year.Value); 
             #endregion
         }
     }
