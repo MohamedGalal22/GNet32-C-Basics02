@@ -34,8 +34,28 @@ namespace GNet32_C_Basics02
             //Look at the line below.Is it a compile - time error, a runtime error, or a logical error? Fix it.
             // =====>>  this is a compile-time error
             //int pages = "464";
-            int pages = int.Parse("464");
-            Console.WriteLine(pages);
+            //int pages = int.Parse("464");
+            //Console.WriteLine(pages);
+            #endregion
+
+            #region Q04
+            //Write code that divides 10 by 0 inside a try block, catches the exception, prints "Cannot divide by
+            // zero", and then prints "Done" in a finally block. 
+            try 
+            {
+                int x = 10;
+                int y = 0;
+                int result = x / y;
+                Console.WriteLine(result);
+            }
+            catch (DivideByZeroException ex)
+            {
+                Console.WriteLine("Cannot divide by zero");
+            }
+            finally
+            {
+                Console.WriteLine("Done");
+            }
             #endregion
 
         }
