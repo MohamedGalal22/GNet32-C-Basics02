@@ -60,10 +60,18 @@ namespace GNet32_C_Basics02
 
             #region Q05
             //Declare an int pages = 300; then store it in a double variable without using a cast.
-            int pages = 300;
-            double p = pages;
-            Console.WriteLine(p);
+            //int pages = 300;
+            //double p = pages;
+            //Console.WriteLine(p);
             #endregion
+
+            #region Q06
+            //Declare a double price = 49.99; then convert it into an int using a cast.
+            double price = 49.99;
+            //int p = Convert.ToInt32(price); // this use Rounds ==> 50
+            int p = (int)price;
+            Console.WriteLine(p);
+            #endregion        
+            }
         }
-    }
 }
