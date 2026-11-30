@@ -1,4 +1,7 @@
 ﻿
+using System.Drawing;
+using System.Runtime.Intrinsics.X86;
+
 namespace GNet32_C_Basics02
 {
     internal class Program
@@ -71,9 +74,27 @@ namespace GNet32_C_Basics02
 
             #region Q07
             //Given string pagesText = "464";, convert it into an int using the Convert class.
-            string pagesText = "464";
-            int pages = Convert.ToInt32(pagesText);
-            Console.WriteLine(pages+6);
+            //string pagesText = "464";
+            //int pages = Convert.ToInt32(pagesText);
+            //Console.WriteLine(pages+6);
+            #endregion
+
+            #region Q08
+            //Given string yearText = "2023";, convert it using int.Parse(). Then given string badText = "abc";,
+            // use int.TryParse() to safely try converting it, and print "Invalid number" if it fails. 
+            string yearText = "2023";
+            int year = int.Parse(yearText);
+            Console.WriteLine(year);
+            string badText = "abc";
+            bool BadText = int.TryParse(badText,out int result);
+            if (BadText)
+            {
+                Console.WriteLine(result);
+            }
+            else
+            {
+                Console.WriteLine("Invalid number");
+            }
             #endregion
         }
     }
