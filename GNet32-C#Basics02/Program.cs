@@ -1,8 +1,4 @@
-﻿using System.Drawing;
-using System.Dynamic;
-using System.Numerics;
-using System.Timers;
-
+﻿
 namespace GNet32_C_Basics02
 {
     internal class Program
@@ -67,11 +63,18 @@ namespace GNet32_C_Basics02
 
             #region Q06
             //Declare a double price = 49.99; then convert it into an int using a cast.
-            double price = 49.99;
-            //int p = Convert.ToInt32(price); // this use Rounds ==> 50
-            int p = (int)price;
-            Console.WriteLine(p);
-            #endregion        
-            }
+            //double price = 49.99;
+            ////int p = Convert.ToInt32(price); // this use Rounds ==> 50
+            //int p = (int)price;
+            //Console.WriteLine(p);
+            #endregion
+
+            #region Q07
+            //Given string pagesText = "464";, convert it into an int using the Convert class.
+            string pagesText = "464";
+            int pages = Convert.ToInt32(pagesText);
+            Console.WriteLine(pages+6);
+            #endregion
         }
+    }
 }
