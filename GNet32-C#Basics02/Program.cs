@@ -125,9 +125,16 @@ namespace GNet32_C_Basics02
 
             #region Q12
             //Declare a string? reviewer = null;. Print whether it is null.
-            string? reviewer = null;
-            Console.WriteLine(reviewer != null ? reviewer : "Reviewer is null");
-            #endregion       
+            //string? reviewer = null;
+            //Console.WriteLine(reviewer != null ? reviewer : "Reviewer is null");
+            #endregion
+
+            //Declare a Book? book = null;. Use ?. to safely read book.Title without crashing the program, and
+            // print the result.
+            Book? book = null;
+            book?.Title = "The Great Gatsby";
+            Console.WriteLine(book?.Title ?? "Book title is null");
+
         }
     }
 }
